@@ -28,6 +28,8 @@ Personal portfolio of **Karthick K**, a second-year B.E. Computer Science and En
 - Data Visualisation: Empowering Business with Effective Insights, Tata (Forage), Nov 2026
 - Claude 101, Anthropic, Nov 2026
 - Claude Code 101, Anthropic, Nov 2026
+- The Joy of Computing using Python, NPTEL IIT Madras, Elite, 96%
+- Python for Data Science, NPTEL IIT Madras, Elite, 84%
 
 ## Built with
 
