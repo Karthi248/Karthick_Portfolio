@@ -7,7 +7,7 @@ Personal portfolio of **Karthick K**, a second-year B.E. Computer Science and En
 ## What is on the site
 
 - **Projects:** three projects, each with the problem, what I built, what broke, and an "Honest limits" note on what it still cannot do.
-- **Skills:** Python, C, Java (basics), SQL, data analysis and visualization, generative AI and prompt engineering.
+- **Skills:** Python, C, Java (basics), SQL, Data Analysis and Visualization, Generative AI and Prompt engineering.
 - **Certifications:** eight courses and job simulations (listed below).
 - **Education and activities:** B.E. CSE (CGPA 9.32), gSARC (Team ETA), NSS, FLY-Scholar.
 - **Contact:** email, GitHub and LinkedIn. Open to internships, hackathon teams and project collaborations.
@@ -28,8 +28,6 @@ Personal portfolio of **Karthick K**, a second-year B.E. Computer Science and En
 - Data Visualisation: Empowering Business with Effective Insights, Tata (Forage), Nov 2026
 - Claude 101, Anthropic, Nov 2026
 - Claude Code 101, Anthropic, Nov 2026
-- The Joy of Computing using Python, NPTEL IIT Madras, Elite, 96%
-- Python for Data Science, NPTEL IIT Madras, Elite, 84%
 
 ## Built with
 
